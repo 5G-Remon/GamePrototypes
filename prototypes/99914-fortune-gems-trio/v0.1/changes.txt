@@ -1,0 +1,5 @@
+date: 2026-12-06
+Reduce initial FG spins from 8 to 6
+Reduce retrigger spin from 3 to 2
+Added super super bet mode
+Rebalance math
